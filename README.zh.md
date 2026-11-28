@@ -7,8 +7,20 @@
 
 面向软件工程师的零构建**开源交互式 AI Agent 工程指南**。每一章都将精炼的工程原理与浏览器交互实验台结合，支持调参、透视 Payload 与验证边界条件，并在同仓提供可运行参考代码。
 
+> 💡 **为什么做成交互式？** 纯文字长文很难把动态机制讲透。解释上下文“中间丢失”、混合检索重排或护栏拦截高危操作，写两千字不如在浏览器里滑动一次滑块、看一眼真实 JSON Payload 的变化来得直观。
+
+[![AI Agent 6 层架构步进器交互实验台](https://course-image-bed.oss-cn-beijing.aliyuncs.com/images/2026-11-22T06-30-39-837Z-be34b0d1-lab-agent-lifecycle-hd.gif)](https://qufei1993.github.io/ai-agent-guide/zh/agent-architecture-map.html)
+
 - **核心机制与语言无关**：参考代码默认使用 TypeScript，所有工程模式与架构权衡同样适用于 Python、Go、Java 等技术栈。
 - **聚焦核心边界**：重点覆盖 LLM 约束、Agent 执行机制与 RAG 证据链路，不包含重型商业 SaaS 脚手架、模型后训练（SFT / RL）或复杂多 Agent 编排。
+
+## ✨ 精选交互实验台速览
+
+无需登录与本地配置，浏览器点开即玩：
+
+- 🔬 **[单次任务如何穿过 6 层架构（流程步进器）](https://qufei1993.github.io/ai-agent-guide/zh/agent-architecture-map.html#lab-lifecycle)**：顺着排障任务观察 Context 拼装、工具调用与真实 Payload 流转；切换“关闭护栏”模式可实时演练未审批高危回滚被直接放行的故障状态。
+- 🔬 **[上下文组装与注意力 U 型衰减曲线](https://qufei1993.github.io/ai-agent-guide/zh/context-engineering.html#lab-1)**：在 20 个文档槽位间移动关键证据，直观复现为什么证据落在正中间时准确率会骤降至 55%。
+- 🔬 **[BM25 精确词匹配 vs 向量语义检索同屏对照](https://qufei1993.github.io/ai-agent-guide/zh/hybrid-search-reranking.html#lab-1)**：切换精确错误码与同义改写查询，一眼看清两路召回各自的失效边界与混合重排的必要性。
 
 ## 学习路线图
 

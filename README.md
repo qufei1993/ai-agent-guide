@@ -7,8 +7,20 @@
 
 An open-source, zero-build **interactive engineering guide** to LLMs, Agents, and RAG. Every chapter pairs concise engineering mental models with browser labs where you can tune parameters, inspect live payloads, and test failure boundaries—backed by runnable reference code in the same repository.
 
+> 💡 **Why interactive?** Explaining dynamic agent mechanics (attention decay across context slots, hybrid search reranking, runtime guardrail intercepts) with walls of static text is tedious to read. Tweaking a live slider and inspecting real JSON payloads makes it click in seconds.
+
+[![AI Agent Engineering Architecture Map Interactive Lab](https://course-image-bed.oss-cn-beijing.aliyuncs.com/images/2026-11-22T06-30-39-837Z-be34b0d1-lab-agent-lifecycle-hd.gif)](https://qufei1993.github.io/ai-agent-guide/en/agent-architecture-map.html)
+
 - **Language-Agnostic Mechanics**: Reference examples use TypeScript, while all engineering patterns apply directly to Python, Go, Java, or any stack.
 - **Focused Scope**: Covers LLM control, Agent execution mechanics, and grounded RAG pipelines—intentionally excluding heavyweight SaaS boilerplate, post-training (SFT/RL), and complex multi-agent orchestration.
+
+## ✨ Featured Interactive Labs
+
+Test these directly in your browser without any setup:
+
+- 🔬 **[6-Layer Agent Task Flow Simulator](https://qufei1993.github.io/ai-agent-guide/en/agent-architecture-map.html#lab-lifecycle)**: Step through context assembly, tool calls, and state persistence with live payloads—or toggle off guardrails to witness unsafe rollback bypasses in real time.
+- 🔬 **[Attention U-Curve & "Lost in the Middle"](https://qufei1993.github.io/ai-agent-guide/en/context-engineering.html#lab-1)**: Shift relevant evidence across 20 context slots to see retrieval accuracy drop to 55% in the middle.
+- 🔬 **[BM25 vs. Vector Hybrid Retrieval](https://qufei1993.github.io/ai-agent-guide/en/hybrid-search-reranking.html#lab-1)**: Side-by-side keyword recall vs semantic embeddings to observe exact error code vs paraphrased query boundaries.
 
 ## Learning Roadmap
 
