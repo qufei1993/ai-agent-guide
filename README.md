@@ -9,7 +9,7 @@ An open-source, zero-build **interactive engineering guide** to LLMs, Agents, an
 
 > 💡 **Why interactive?** Explaining dynamic agent mechanics (attention decay across context slots, hybrid search reranking, runtime guardrail intercepts) with walls of static text is tedious to read. Tweaking a live slider and inspecting real JSON payloads makes it click in seconds.
 
-[![AI Agent Engineering Architecture Map Interactive Lab](https://course-image-bed.oss-cn-beijing.aliyuncs.com/images/2026-11-22T06-30-39-837Z-be34b0d1-lab-agent-lifecycle-hd.gif)](https://qufei1993.github.io/ai-agent-guide/en/agent-architecture-map.html)
+[![AI Agent Engineering Architecture Map Interactive Lab](https://course-image-bed.oss-cn-beijing.aliyuncs.com/images/2026-11-28T23-53-36-356Z-777f4634-lab-agent-lifecycle-en.gif)](https://qufei1993.github.io/ai-agent-guide/en/agent-architecture-map.html)
 
 - **Language-Agnostic Mechanics**: Reference examples use TypeScript, while all engineering patterns apply directly to Python, Go, Java, or any stack.
 - **Focused Scope**: Covers LLM control, Agent execution mechanics, and grounded RAG pipelines—intentionally excluding heavyweight SaaS boilerplate, post-training (SFT/RL), and complex multi-agent orchestration.
